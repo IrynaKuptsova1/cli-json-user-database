@@ -1,0 +1,19 @@
+{
+  "name": "cli-primitive-db",
+  "version": "1.0.0",
+  "description": "Interactive CLI database storing user profiles in JSON",
+  "main": "index.ts",
+  "scripts": {
+    "run-with-node": "npx tsx index.ts",
+    "run-with-bun": "bun index.ts"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "license": "ISC"
+}
